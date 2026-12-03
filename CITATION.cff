@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the working paper below."
+title: "Market-State Cross-Sectional Momentum"
+type: software
+authors:
+  - family-names: "Rodon Comas"
+    given-names: "Arnau"
+repository-code: "https://github.com/arnaurodondev/market-state-cross-sectional-momentum"
+license: "Apache-2.0"
+preferred-citation:
+  type: report
+  status: preprint
+  title: "Winners & Losers in Motion: A Market-State Momentum Signal that Reverses Roles for Robust Returns (1940-2024)"
+  authors:
+    - family-names: "Rodon Comas"
+      given-names: "Arnau"
+  publisher:
+    name: "SSRN"
+  number: "5130289"
+  year: 2025
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5130289"
+  notes: "Working paper"
