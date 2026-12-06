@@ -72,7 +72,7 @@ Running the notebook end‑to‑end will regenerate:
 * 20‑year rolling return, Sharpe ratio, and draw‑down plots
 * LaTeX‑ready tables of mean returns, HAC t‑statistics, and Bonferroni thresholds
 
-All figures in the PDF were produced on an **MSI Vector 16HX A13V (Intel i9‑13980HX, 64 GB RAM)** and the full pipeline completed in **≈2 hours**; on a modest cloud VM you can expect a similar wall‑clock time thanks to multi‑core parallelisation.
+The full pipeline takes about two hours on a multi-core machine.
 
 ---
 
